@@ -5,21 +5,21 @@
 class Blogwatcher < Formula
   desc "Track blog articles and detect new posts."
   homepage "https://github.com/hanw39/blogwatcher"
-  version "1.0.0"
+  version "1.0.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/hanw39/blogwatcher/releases/download/v1.0.0/blogwatcher_1.0.0_darwin_amd64.tar.gz"
-      sha256 "764856fb56b07a689e219786b10104c27bf7ad1048959651a845b91833d0c4e5"
+      url "https://github.com/hanw39/blogwatcher/releases/download/v1.0.1/blogwatcher_1.0.1_darwin_amd64.tar.gz"
+      sha256 "6db407a6d1bbad2f102ff011a4d5616f151b39b0adc0c5d46880fae435e71891"
 
       define_method(:install) do
         bin.install "blogwatcher"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/hanw39/blogwatcher/releases/download/v1.0.0/blogwatcher_1.0.0_darwin_arm64.tar.gz"
-      sha256 "9e317e03358cc86ec848c7c84d312a090bed97703ef17440de23ffc4d668851e"
+      url "https://github.com/hanw39/blogwatcher/releases/download/v1.0.1/blogwatcher_1.0.1_darwin_arm64.tar.gz"
+      sha256 "66935b2f13ef66af334ad73eafbdc880b9725770df0476fe0abc562dc8ac558a"
 
       define_method(:install) do
         bin.install "blogwatcher"
@@ -29,8 +29,8 @@ class Blogwatcher < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hanw39/blogwatcher/releases/download/v1.0.0/blogwatcher_1.0.0_linux_amd64.tar.gz"
-      sha256 "6c48d3a54959a43d978784d9b01e4696ce88f14abcd4fb63d34f71e75f6b6a9e"
+      url "https://github.com/hanw39/blogwatcher/releases/download/v1.0.1/blogwatcher_1.0.1_linux_amd64.tar.gz"
+      sha256 "d18bd8fa453f5f171281318d529579a826b66e006959e3be8daf2632efb7bb88"
       define_method(:install) do
         bin.install "blogwatcher"
       end
